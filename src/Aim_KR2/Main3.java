@@ -1,6 +1,6 @@
 package Aim_KR2;
 
-public class Main33 {
+public class Main3 {
     public static void main(String[] args) {
         // Спросить пользователя "как тебя зовут?"
         //прочитать его имя
